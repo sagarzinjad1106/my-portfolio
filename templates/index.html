@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Zinjad | Cloud & DevOps Engineer Portfolio</title>
+    <!-- Google Fonts for clean typography -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        /* Header / Navbar */
+        header {
+            background-color: #1e293b;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #334155;
+        }
+        header h2 {
+            color: #38bdf8;
+            font-size: 1.5rem;
+        }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 10% 60px;
+            background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        .hero span {
+            color: #38bdf8;
+        }
+        .hero p {
+            color: #94a3b8;
+            max-width: 650px;
+            margin: 0 auto 25px;
+            font-size: 1.1rem;
+        }
+
+        /* Container & Sections */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            border-left: 4px solid #38bdf8;
+            padding-left: 12px;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 50px;
+        }
+        .skill-badge {
+            background-color: #1e293b;
+            color: #38bdf8;
+            padding: 8px 18px;
+            border-radius: 20px;
+            border: 1px solid #334155;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        /* Cards Grid (Projects & Certificates) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        .card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.2s, border-color 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: #f1f5f9;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            text-align: center;
+            background-color: #0284c7;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #0369a1;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #1e293b;
+            color: #64748b;
+            border-top: 1px solid #334155;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Portfolio</h2>
+        <nav>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+        </nav>
+    </header>
+
+    <!-- Hero / About Section -->
+    <section class="hero">
+        <h1>Hi, I'm <span>Sagar Zinjad</span></h1>
+        <p>Aspiring Cloud & DevOps Engineer passionate about AWS Cloud Infrastructure, Linux Administration, Docker Containerization, and Python Web Development.</p>
+    </section>
+
+    <div class="container">
+        
+        <!-- Skills Section -->
+        <h2 id="skills" class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <span class="skill-badge">AWS (EC2, S3, VPC, IAM)</span>
+            <span class="skill-badge">Docker</span>
+            <span class="skill-badge">Linux Administration</span>
+            <span class="skill-badge">Python & Flask</span>
+            <span class="skill-badge">Git & GitHub</span>
+            <span class="skill-badge">CloudFormation (IaC)</span>
+            <span class="skill-badge">CI/CD Pipelines</span>
+        </div>
+
+        <!-- Projects Section -->
+        <h2 id="projects" class="section-title">Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <h3>Containerized Portfolio Web App</h3>
+                    <p>Built a responsive portfolio web application using Python Flask and HTML/CSS, packaged into a Docker container for cloud deployment.</p>
+                </div>
+                <a href="https://github.com" target="_blank" class="btn">View on GitHub</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>AWS VPC & EC2 Architecture</h3>
+                    <p>Designed a secure Virtual Private Cloud with public/private subnets, NAT Gateways, and automated server provisioning using CloudFormation.</p>
+                </div>
+                <a href="https://github.com" target="_blank" class="btn">View Architecture</a>
+            </div>
+        </div>
+
+        <!-- Certificates Section -->
+        <h2 id="certificates" class="section-title">Certifications</h2>
+        <div class="grid">
+            
+            <!-- Certificate 1 -->
+            <div class="card">
+                <div>
+                    <h3>AWS Certified Cloud Practitioner</h3>
+                    <p>Validated foundational knowledge of AWS Cloud architecture, security, pricing, and core services.</p>
+                </div>
+                <!-- खालील 'cert1.pdf' च्या जागी तुमच्या सर्टिफिकेट फाईलचे नाव टाका -->
+                <a href="/certificate/cert1.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+            <!-- Certificate 2 -->
+            <div class="card">
+                <div>
+                    <h3>AWS re/Start Graduate</h3>
+                    <p>Completed intensive cloud computing training covering Linux, Python, networking, and AWS operations.</p>
+                </div>
+                <!-- खालील 'cert2.pdf' च्या जागी दुसऱ्या सर्टिफिकेट फाईलचे नाव टाका -->
+                <a href="/certificate/cert2.pdf" target="_blank" class="btn">View Certificate</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Sagar Zinjad. Built with Python Flask & Docker.</p>
+    </footer>
+
+</body>
+</html>
+
