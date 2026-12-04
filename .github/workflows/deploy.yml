@@ -35,5 +35,5 @@ jobs:
             docker pull ${{ secrets.DOCKER_USERNAME }}/my-portfolio:latest
             docker stop portfolio-app || true
             docker rm portfolio-app || true
-            docker run -d -p 80:5000 --restart always --name portfolio-app ${{ secrets.DOCKER_USERNAME }}/my-portfolio:latest
+            docker run -d -p 127.0.0.1:5000:5000 --restart always --name portfolio-app ${{ secrets.DOCKER_USERNAME }}/my-portfolio:latest
             docker image prune -f
